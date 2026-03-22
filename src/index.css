@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@layer base {
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background-color: #ffffff;
+    color: #1E1E1E;
+  }
+  html { scroll-behavior: smooth; }
+
+  /* hide scrollbar on carousel rows */
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+}
